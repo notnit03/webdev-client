@@ -8,11 +8,12 @@ const LINKS = [
   { href: "/labs/lab3", id: "wd-lab3-link", label: "Lab 3", match: (p: string) => p.includes("/lab3") },
   { href: "/labs/lab4", id: "wd-lab4-link", label: "Lab 4", match: (p: string) => p.includes("/lab4") },
   { href: "/labs/lab5", id: "wd-lab5-link", label: "Lab 5", match: (p: string) => p.includes("/lab5") },
+  { href: "/labs/lab6", id: "wd-lab6-link", label: "Lab 6", match: (p: string) => p.includes("/lab6") },
   { href: "/", id: "wd-kambaz-link", label: "Kambaz", match: () => false },
   { href: "/book/ch1", id: "wd-toc-book-link", label: "Chapter 1", match: () => false },
   { href: "https://kambaz.dev/book/ch3", id: "wd-book-ch3-link", label: "Book Ch3", match: () => false },
   { href: "https://github.com/notnit03/webdev-server", id: "wd-server-github-link", label: "Server GitHub", match: () => false },
-  { href: "https://webdev-server-jogn.onrender.com", id: "wd-server-link", label: "Server", match: () => false },
+  { href: "https://webdev-server-a6-mdpr.onrender.com", id: "wd-server-link", label: "Server", match: () => false },
 ] as const;
 const activeStyle = {
   backgroundColor: "#2563eb",
